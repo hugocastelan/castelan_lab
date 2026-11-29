@@ -2,11 +2,100 @@
 title: "Students"
 ---
 
-# Current Students
+## Student supervision and mentoring
 
-- Nestor Ivan Ortiz Rosas – bacteriophage genomics  
-- Raúl Cruz Marban – viral proteins and plastic degradation  
-- María Guadalupe Ayala – desert microbiomes  
-- Eduardo Ferreira Tijera – tick transcriptomics  
-- Carlos Corona Sanchez – heavy metal resistance enzymes  
-- Laura Guerrero Martinez – mosquito viromes
+My research mentoring focuses on bioinformatics, viral evolution,
+microbial ecology, comparative genomics, and metagenomics.
+
+### Supervision record
+
+- **Graduated students:** 8
+- **Current students:** 4
+
+---
+
+## Current Students
+
+### PhD Students
+
+- **Carlos Corona Sánchez**  
+  National Polytechnic Institute (ENCB-IPN), Mexico.  
+  In silico characterization of heavy metal resistance enzymes
+  in ESKAPE pathogens.  
+  In collaboration with Dr. Graciela Castro Escarpulli.
+
+- **Laura Guerrero Martínez**  
+  Universidad Autónoma de la Ciudad de México (UACM), Mexico.  
+  Characterization of virome diversity in female *Aedes aegypti*
+  mosquitoes collected in Mexico.  
+  Co-supervised with Dr. Selene Zárate Guerra.
+
+### Undergraduate Students
+
+- **Néstor Iván Ortiz Rosas**  
+  Universidad Nacional Autónoma de México (UNAM), Mexico.  
+  Genomic analysis of bacteriophages associated with
+  *Raoultella ornithinolytica*.  
+  Co-supervised with Dr. Maritere Domínguez Rojas.
+
+- **Raúl Cruz Marbán**  
+  In silico identification and structural characterization
+  of viral proteins with potential plastic-degrading activity.  
+  Co-supervised with Dr. César Millán Pacheco.
+
+---
+
+## Former Students (Alumni)
+
+### PhD Graduates
+
+- **Diana Miranda López (2024)**  
+  National Polytechnic Institute (ENCB-IPN), Mexico.  
+  Reconstruction of a genome-scale metabolic model of
+  *Porphyromonas gingivalis*.  
+  Co-supervised with Dr. Graciela Castro Escarpulli.
+
+### MSc Graduates
+
+- **María Guadalupe Ayala Rodríguez (2026)**  
+  Universidad Autónoma del Estado de Morelos (CIDC-UAEM), Mexico.  
+  Viral diversity, functional potential, and interactions with
+  microbial communities in arid environments.  
+  Co-supervised with Dr. Sonia Dávila Ramos.
+
+- **Eduardo Ferreira Tijera (2026)**  
+  Universidad Autónoma del Estado de Morelos (CIDC-UAEM), Mexico.  
+  Comparative transcriptomic analysis of three strains of
+  *Rhipicephalus microplus* to identify mechanisms of
+  fipronil resistance.  
+  Co-supervised with Dr. Raquel Cossio.
+
+### Undergraduate Graduates
+
+- **Jennifer Vianey Fernández Dodero (2025)**  
+  Antibiotic resistance phenotypes in *Pseudomonas aeruginosa*
+  under different nutritional conditions.  
+  Co-supervised with Dr. Norma Rojas Ruiz.
+
+- **Cinthya Villanueva Romero (2023)**  
+  Universidad Nacional Autónoma de México (UNAM), Mexico.  
+  Coronaviruses and SARS-CoV-2 variants circulating in Mexico.
+
+- **Jesús Alberto Nequis González (2023)**  
+  Universidad Nacional Autónoma de México (UNAM), Mexico.  
+  Bioinformatics tools for viral identification.
+
+- **Gloria Abigail Millán Zamudio (2017)**  
+  Faculty of Chemistry, UNAM, Mexico.  
+  Identification of molecular markers for species-level
+  identification of *Shigella*.
+
+- **Adam Vázquez Martínez (2017)**  
+  FES Cuautitlán, UNAM, Mexico.  
+  Comparative evaluation of library quantification methods
+  for Ion Torrent sequencing and bacterial identification
+  in food samples.
+
+---
+
+*Last updated: November 2026.*
