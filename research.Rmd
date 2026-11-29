@@ -84,4 +84,27 @@ Extreme environments such as hydrothermal vents host unique microbial and viral 
 
 ## Bioinformatics and computational genomics
 
-Modern genomics requires powerful computational approaches to analyze large biological datasets. I develop and apply bioinformatic tools for genome analysis, phylogenetics, metagenomics, and evolutionary modeling. These methods enable the discovery of novel genes, viral diversity, and evolutionary patterns across microbial and viral genomes.
+## Bioinformatics Resources and Database Development
+
+### HADEG: A Curated Hydrocarbon Aerobic Degradation Enzymes and Genes Database
+
+![](images/logo_HADEG.png){width=200px}
+
+HADEG is a curated bioinformatics resource designed to identify
+and functionally annotate genes and enzymes involved in aerobic
+hydrocarbon degradation.
+
+The database supports environmental metagenomic analyses,
+the characterization of microbial metabolic potential, and
+the identification of genes with applications in bioremediation
+and environmental biotechnology.
+
+**Associated publication**
+
+Rojas-Vargas, J., **Castelán-Sánchez, H. G.**, & Pardo-López, L.
+(2023). HADEG: a curated hydrocarbon aerobic degradation
+enzymes and genes database.
+*Computational Biology and Chemistry*, 107, 107966.
+
+- [Scientific publication](https://doi.org/10.1016/j.compbiolchem.2023.107966)
+- [GitHub repository and database](https://github.com/jarojasva/HADEG)
